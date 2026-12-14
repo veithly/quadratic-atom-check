@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quadratic-atom-check"
+version = "1.0.0"
+description = "Exact irreducibility tests and factor witnesses in imaginary quadratic orders"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+quadratic-atom-check = "quadratic_atom_check.__main__:main"
+
+[tool.setuptools]
+packages = ["quadratic_atom_check"]
